@@ -1,0 +1,31 @@
+# --- Backend ---
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-dotenv==1.0.1
+python-multipart==0.0.9
+pydantic==2.9.2
+
+# --- File / OCR processing ---
+pypdf==4.3.1
+pytesseract==0.3.13
+Pillow==10.4.0
+
+# --- Gemini ---
+# google-generativeai is fully sunset — replaced by the unified google-genai SDK.
+google-genai>=1.20.0
+
+# --- RAG stack ---
+# langchain-google-genai>=4.0.0 is required to run on the new google-genai SDK;
+# pull the rest of the LangChain stack up to versions that are compatible with it.
+langchain>=0.3.27
+langchain-community>=0.3.27
+langchain-google-genai>=4.0.0
+langchain-text-splitters>=0.3.8
+faiss-cpu==1.8.0.post1
+
+# --- Frontend ---
+streamlit==1.38.0
+requests==2.32.3
+pandas==2.2.2
+plotly==5.24.0
+groq

@@ -1,0 +1,40 @@
+# Environment variables
+.env
+*.env
+backend/.env
+frontend/.env
+
+# Virtual environments
+venv/
+env/
+backend/venv/
+frontend/venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Databases
+*.db
+vitalis.db
+health_reports.db
+
+# Vector stores / embeddings
+chroma_db/
+vectorstores/
+
+# Temp/uploads (usually regenerated, not needed in repo)
+temp/
+uploads/
+
+# Reports (if these contain user data)
+reports/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
